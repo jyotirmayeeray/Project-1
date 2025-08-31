@@ -1,0 +1,9 @@
+version: 0.0
+Resources:
+  - myApp:
+      Type: Kubernetes::Manifest
+      Properties:
+        Files:
+          - deployment.yaml
+          - service.yaml
+
